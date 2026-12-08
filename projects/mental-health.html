@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#ffffff">
+	<meta name="description" content="Exploratory analysis of self-reported mental health days in the 2022 BRFSS survey, with transparent evaluation caveats.">
+	<link rel="canonical" href="https://osadose.github.io/projects/mental-health.html">
+	<link rel="stylesheet" href="../assets/css/portfolio.css">
+	<title>Mental health survey analysis — Ose Osadolor</title>
+</head>
+<body>
+	<a class="skip-link" href="#main">Skip to content</a>
+	<header class="site-header">
+		<a class="site-brand" href="../index.html">Ose Osadolor <span>· Data &amp; AI</span></a>
+		<nav aria-label="Main navigation">
+			<a href="../index.html#projects">Projects</a>
+			<a href="../index.html#about">About</a>
+			<a href="https://github.com/osadose" target="_blank" rel="noopener noreferrer">GitHub</a>
+		</nav>
+	</header>
+	<main id="main">
+		<article class="case-study section-wrap">
+			<a class="back-link" href="../index.html#projects">← All projects</a>
+			<header class="case-header">
+				<p class="eyebrow">PUBLIC HEALTH · CLASSIFICATION</p>
+				<h1>Mental health indicators in survey data</h1>
+				<p class="case-lede">An exploratory notebook that groups self-reported mental health days and compares classification approaches on a large public survey dataset.</p>
+				<div class="case-tags"><span>BRFSS 2022</span><span>Logistic regression</span><span>Class imbalance</span></div>
+			</header>
+			<figure class="case-visual">
+				<img src="../images/mental-health-target-distribution.png" alt="Saved notebook chart of processed mental-health labels: 274,296 zero-day labels and 170,836 one-or-more-day labels; not population prevalence.">
+			</figure>
+
+			<div class="case-body">
+				<div class="case-main">
+					<section class="case-section">
+						<h2>Question</h2>
+						<p>Can a simple classifier distinguish between respondents reporting zero days and at least one day when their mental health was not good, using other survey responses? This is a retrospective modeling exercise, not a screening or diagnostic application.</p>
+					</section>
+					<section class="case-section">
+						<h2>Data and target</h2>
+						<p>The notebook loads the 2022 Behavioral Risk Factor Surveillance System (BRFSS) LLCP XPORT file from a Google Drive path. It cleans the self-reported <code>MENTHLTH</code> field by treating 88 as zero days and 77/99 as missing, then creates a binary target: zero versus one or more reported days. The source dataset and documentation are available from the <a href="https://www.cdc.gov/brfss/annual_data/annual_2022.html" target="_blank" rel="noopener noreferrer">CDC’s 2022 BRFSS page</a>.</p>
+						<p>The source dataset is not included in this repository. Access, licensing, and the survey’s sampling design should be considered before reproducing or interpreting the analysis.</p>
+					</section>
+					<section class="case-section">
+						<h2>Approach</h2>
+						<p>The notebook removes columns with more than 50% missing values, applies most-frequent-value imputation, and compares logistic regression and decision-tree classifiers. It also explores random undersampling and oversampling, using accuracy, class-level precision/recall, and ROC analysis.</p>
+					</section>
+					<section class="case-section">
+						<h2>What the notebook reports</h2>
+						<p>The notebook’s processed table contains 274,296 zero-day labels and 170,836 one-or-more-day labels. These counts include target values filled by the notebook’s most-frequent imputer, so they are not a valid estimate of BRFSS prevalence.</p>
+						<p>On its saved 30% holdout split, the notebook reports 72.6% accuracy for its class-weighted logistic regression and 74.2% for logistic regression trained with random oversampling. These are the notebook’s recorded outputs, not independently reproduced or validated estimates.</p>
+					</section>
+					<section class="case-section">
+						<h2>Limitations and next steps</h2>
+						<ul>
+							<li>The most-frequent imputer is applied to the dataframe after the target is created, so missing target labels can be filled as if they were observed classes. The displayed class counts are not true respondent counts.</li>
+							<li>The imputer is fitted to the full dataset before the train/test split, allowing information from the holdout into preprocessing. The reported holdout scores are therefore not clean estimates of generalization.</li>
+							<li>Survey weights and the BRFSS complex sampling design are not incorporated; numeric survey codes may also be treated as ordinary numeric measurements.</li>
+							<li>The binary label describes a self-reported measure over a recent period. It is not a diagnosis, a measure of clinical severity, or an appropriate basis for decisions about individuals.</li>
+						</ul>
+						<p>A stronger follow-up would put imputation and resampling inside a training-only pipeline, use a stratified evaluation design, account for survey design where appropriate, and report calibration and subgroup limitations.</p>
+					</section>
+				</div>
+				<aside class="case-sidebar" aria-label="Project links and summary">
+					<h2>Project notes</h2>
+					<dl>
+						<div><dt>Format</dt><dd>Exploratory notebook</dd></div>
+						<div><dt>Data access</dt><dd>BRFSS file required separately</dd></div>
+						<div><dt>Intended use</dt><dd>Educational analysis only</dd></div>
+					</dl>
+					<a class="project-link" href="https://github.com/osadose/osadose.github.io/blob/main/MHP.ipynb" target="_blank" rel="noopener noreferrer">Open notebook on GitHub ↗</a>
+				</aside>
+			</div>
+		</article>
+	</main>
+	<footer class="site-footer">
+		<p>© Ose Osadolor</p>
+		<div><a href="../index.html#projects">Projects</a><a href="https://github.com/osadose" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+	</footer>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#ffffff">
+	<meta name="description" content="A Naive Bayes movie-review sentiment baseline using NLTK's movie_reviews corpus, with its reported result and split limitations.">
+	<link rel="canonical" href="https://osadose.github.io/projects/movie-sentiment.html">
+	<link rel="stylesheet" href="../assets/css/portfolio.css">
+	<title>Movie review sentiment — Ose Osadolor</title>
+</head>
+<body>
+	<a class="skip-link" href="#main">Skip to content</a>
+	<header class="site-header">
+		<a class="site-brand" href="../index.html">Ose Osadolor <span>· Data &amp; AI</span></a>
+		<nav aria-label="Main navigation">
+			<a href="../index.html#projects">Projects</a>
+			<a href="../index.html#about">About</a>
+			<a href="https://github.com/osadose" target="_blank" rel="noopener noreferrer">GitHub</a>
+		</nav>
+	</header>
+	<main id="main">
+		<article class="case-study section-wrap">
+			<a class="back-link" href="../index.html#projects">← All projects</a>
+			<header class="case-header">
+				<p class="eyebrow">NATURAL LANGUAGE PROCESSING · CLASSIFICATION</p>
+				<h1>Movie review sentiment</h1>
+				<p class="case-lede">A simple word-presence Naive Bayes baseline for labeling movie reviews as positive or negative.</p>
+				<div class="case-tags"><span>NLTK movie_reviews</span><span>Naive Bayes</span><span>Text classification</span></div>
+			</header>
+			<div class="case-body">
+				<div class="case-main">
+					<section class="case-section">
+						<h2>Question</h2>
+						<p>Can a simple classifier use words present in a review to estimate whether the review is labeled positive or negative?</p>
+					</section>
+					<section class="case-section">
+						<h2>Data and method</h2>
+						<p>The notebook uses NLTK’s movie_reviews corpus, with positive and negative labels. Each review is represented as a dictionary of words present, and an NLTK Naive Bayes classifier learns from 750 reviews per class.</p>
+					</section>
+					<section class="case-section feature-story" aria-labelledby="word-cues-title">
+						<p class="eyebrow">A LOOK INSIDE THE MODEL</p>
+						<h2 id="word-cues-title">Words that tilt the prediction</h2>
+						<p>The notebook's informative-feature output gives a likelihood ratio for how strongly each word favors one class over the other. Filter the reported cues below.</p>
+						<div class="word-filter-controls" role="group" aria-label="Filter informative words">
+							<button class="filter-button" type="button" data-word-filter="all" aria-pressed="true">All cues</button>
+							<button class="filter-button" type="button" data-word-filter="positive" aria-pressed="false">Positive</button>
+							<button class="filter-button" type="button" data-word-filter="negative" aria-pressed="false">Negative</button>
+						</div>
+						<noscript><p class="noscript-note">Word filters need JavaScript; all cues remain visible.</p></noscript>
+						<p class="word-cue-status" aria-live="polite">Showing 10 cues</p>
+						<ul class="word-cues" aria-label="Reported word likelihood ratios">
+							<li class="word-cue positive-cue" data-polarity="positive">
+								<div class="cue-heading"><span class="cue-word">magnificent</span><span class="cue-score">15.0 : 1</span></div>
+								<div class="cue-track" aria-hidden="true"><span style="--cue-width: 100%"></span></div>
+								<span class="cue-direction">Favors positive</span>
+							</li>
+							<li class="word-cue positive-cue" data-polarity="positive">
+								<div class="cue-heading"><span class="cue-word">outstanding</span><span class="cue-score">13.6 : 1</span></div>
+								<div class="cue-track" aria-hidden="true"><span style="--cue-width: 91%"></span></div>
+								<span class="cue-direction">Favors positive</span>
+							</li>
+							<li class="word-cue negative-cue" data-polarity="negative">
+								<div class="cue-heading"><span class="cue-word">insulting</span><span class="cue-score">13.0 : 1</span></div>
+								<div class="cue-track" aria-hidden="true"><span style="--cue-width: 87%"></span></div>
+								<span class="cue-direction">Favors negative</span>
+							</li>
+							<li class="word-cue negative-cue" data-polarity="negative">
+								<div class="cue-heading"><span class="cue-word">vulnerable</span><span class="cue-score">12.3 : 1</span></div>
+								<div class="cue-track" aria-hidden="true"><span style="--cue-width: 82%"></span></div>
+								<span class="cue-direction">Favors negative</span>
+							</li>
+							<li class="word-cue negative-cue" data-polarity="negative">
+								<div class="cue-heading"><span class="cue-word">ludicrous</span><span class="cue-score">11.8 : 1</span></div>
+								<div class="cue-track" aria-hidden="true"><span style="--cue-width: 79%"></span></div>
+								<span class="cue-direction">Favors negative</span>
+							</li>
+							<li class="word-cue positive-cue" data-polarity="positive">
+								<div class="cue-heading"><span class="cue-word">avoids</span><span class="cue-score">11.7 : 1</span></div>
+								<div class="cue-track" aria-hidden="true"><span style="--cue-width: 78%"></span></div>
+								<span class="cue-direction">Favors positive</span>
+							</li>
+							<li class="word-cue negative-cue" data-polarity="negative">
+								<div class="cue-heading"><span class="cue-word">uninvolving</span><span class="cue-score">11.7 : 1</span></div>
+								<div class="cue-track" aria-hidden="true"><span style="--cue-width: 78%"></span></div>
+								<span class="cue-direction">Favors negative</span>
+							</li>
+							<li class="word-cue positive-cue" data-polarity="positive">
+								<div class="cue-heading"><span class="cue-word">astounding</span><span class="cue-score">10.3 : 1</span></div>
+								<div class="cue-track" aria-hidden="true"><span style="--cue-width: 69%"></span></div>
+								<span class="cue-direction">Favors positive</span>
+							</li>
+							<li class="word-cue positive-cue" data-polarity="positive">
+								<div class="cue-heading"><span class="cue-word">fascination</span><span class="cue-score">10.3 : 1</span></div>
+								<div class="cue-track" aria-hidden="true"><span style="--cue-width: 69%"></span></div>
+								<span class="cue-direction">Favors positive</span>
+							</li>
+							<li class="word-cue negative-cue" data-polarity="negative">
+								<div class="cue-heading"><span class="cue-word">idiotic</span><span class="cue-score">9.8 : 1</span></div>
+								<div class="cue-track" aria-hidden="true"><span style="--cue-width: 65%"></span></div>
+								<span class="cue-direction">Favors negative</span>
+							</li>
+						</ul>
+						<p class="visual-note">Bars are scaled to the strongest ratio listed in the notebook. These are model-specific signals, not universal sentiment scores.</p>
+					</section>
+					<section class="case-section">
+						<h2>What the notebook reports</h2>
+						<p>The saved output reports 72.8% accuracy on the remaining 500 reviews (250 per class). The notebook also lists informative words such as “magnificent” and “outstanding” for positive reviews and “insulting” and “ludicrous” for negative reviews.</p>
+					</section>
+					<section class="case-section">
+						<h2>Limitations and next steps</h2>
+						<ul>
+							<li>The notebook uses the first 750 reviews in each class for training and the remainder for testing, rather than a randomized or repeated stratified split. The result may be sensitive to review ordering.</li>
+							<li>Binary word-presence features discard word order, phrase meaning, and context such as negation.</li>
+							<li>Accuracy on this corpus alone does not establish performance on current reviews, other genres, or real users.</li>
+						</ul>
+						<p>A stronger follow-up would compare against a randomized stratified baseline, inspect class-level errors, and test on a separate source of reviews.</p>
+					</section>
+				</div>
+				<aside class="case-sidebar" aria-label="Project links and summary">
+					<h2>Project notes</h2>
+					<dl>
+						<div><dt>Format</dt><dd>Exploratory notebook</dd></div>
+						<div><dt>Corpus</dt><dd>2,000 labeled reviews</dd></div>
+						<div><dt>Holdout</dt><dd>500 reviews</dd></div>
+					</dl>
+					<a class="project-link" href="https://github.com/osadose/osadose/blob/main/Sentiment_Analysis_of_Movie_Reviews_using_Naive_Bayes_Classifier_ipynbed3.ipynb" target="_blank" rel="noopener noreferrer">Open notebook on GitHub ↗</a>
+				</aside>
+			</div>
+		</article>
+	</main>
+	<footer class="site-footer">
+		<p>© Ose Osadolor</p>
+		<div><a href="../index.html#projects">Projects</a><a href="https://github.com/osadose" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+	</footer>
+	<script src="../assets/js/portfolio.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#ffffff">
+	<meta name="description" content="A small-data classification exercise using the UCI Cleveland heart disease dataset, with results and validation limitations stated explicitly.">
+	<link rel="canonical" href="https://osadose.github.io/projects/heart-disease.html">
+	<link rel="stylesheet" href="../assets/css/portfolio.css">
+	<title>Heart disease classification — Ose Osadolor</title>
+</head>
+<body>
+	<a class="skip-link" href="#main">Skip to content</a>
+	<header class="site-header">
+		<a class="site-brand" href="../index.html">Ose Osadolor <span>· Data &amp; AI</span></a>
+		<nav aria-label="Main navigation">
+			<a href="../index.html#projects">Projects</a>
+			<a href="../index.html#about">About</a>
+			<a href="https://github.com/osadose" target="_blank" rel="noopener noreferrer">GitHub</a>
+		</nav>
+	</header>
+	<main id="main">
+		<article class="case-study section-wrap">
+			<a class="back-link" href="../index.html#projects">← All projects</a>
+			<header class="case-header">
+				<p class="eyebrow">HEALTH DATA · SUPERVISED LEARNING</p>
+				<h1>Heart disease classification</h1>
+				<p class="case-lede">A notebook exercise comparing logistic regression with a tuned random forest on the UCI Cleveland heart disease dataset.</p>
+				<div class="case-tags"><span>UCI Cleveland dataset</span><span>Binary classification</span><span>Small-data evaluation</span></div>
+			</header>
+			<figure class="case-visual">
+				<img src="../images/download1.png" alt="Saved notebook correlation matrix of Cleveland heart-disease dataset features; descriptive correlations are not causal evidence.">
+			</figure>
+
+			<div class="case-body">
+				<div class="case-main">
+					<section class="case-section">
+						<h2>Question</h2>
+						<p>How do a scaled logistic regression baseline and a tuned random forest compare when classifying the notebook’s binary heart-disease target?</p>
+					</section>
+					<section class="case-section">
+						<h2>Data and target</h2>
+						<p>The notebook reads the processed Cleveland dataset from the <a href="https://archive.ics.uci.edu/dataset/45/heart+disease" target="_blank" rel="noopener noreferrer">UCI Machine Learning Repository</a>. It replaces question marks with missing values and drops incomplete rows. The target is converted to binary: values above zero indicate presence of heart disease; zero indicates absence.</p>
+					</section>
+					<section class="case-section">
+						<h2>Approach</h2>
+						<p>The notebook creates a single 80/20 train/test split. A standard scaler is fitted on the training features for logistic regression. It then compares a logistic regression model with a random forest selected by hyperparameter search.</p>
+					</section>
+					<section class="case-section">
+						<h2>What the notebook reports</h2>
+						<p>The saved classification reports show 85% accuracy for logistic regression and 87% for the tuned random forest on a 60-row test set. These are single-split notebook results, not a stable benchmark or evidence of clinical usefulness.</p>
+					</section>
+					<section class="case-section">
+						<h2>Limitations and next steps</h2>
+						<ul>
+							<li>The retained dataset is small, so a change in the split could materially change the reported scores.</li>
+							<li>The notebook reports accuracy and class-level metrics but does not establish calibration, external validity, or performance across clinically relevant subgroups.</li>
+							<li>The correlation visual summarizes numeric-coded variables. Categorical codes are treated as numbers, so those correlations should be interpreted cautiously and not as causal effects.</li>
+							<li>This educational exercise is not a medical device, diagnostic tool, or substitute for clinical judgment.</li>
+						</ul>
+						<p>A more reliable comparison would use repeated stratified cross-validation, keep all preprocessing inside a pipeline, and report uncertainty and class-specific metrics alongside accuracy.</p>
+					</section>
+				</div>
+				<aside class="case-sidebar" aria-label="Project links and summary">
+					<h2>Project notes</h2>
+					<dl>
+						<div><dt>Format</dt><dd>Exploratory notebook</dd></div>
+						<div><dt>Dataset</dt><dd>UCI Cleveland heart disease</dd></div>
+						<div><dt>Evaluation</dt><dd>Single 60-row holdout</dd></div>
+					</dl>
+					<a class="project-link" href="https://github.com/osadose/osadose/blob/main/Heart_Disease_Prediction_Using_Machine_Learning.ipynb" target="_blank" rel="noopener noreferrer">Open notebook on GitHub ↗</a>
+				</aside>
+			</div>
+		</article>
+	</main>
+	<footer class="site-footer">
+		<p>© Ose Osadolor</p>
+		<div><a href="../index.html#projects">Projects</a><a href="https://github.com/osadose" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+	</footer>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title description">
+  <title id="title">Words that most influence the notebook's movie sentiment classifier</title>
+  <desc id="description">An editorial word chart compares the model's reported likelihood ratios. Magnificent is the strongest listed positive cue at 15 to 1; insulting is a strong negative cue at 13 to 1.</desc>
+  <rect width="1200" height="800" fill="#f4f0e7"/>
+  <path d="M74 78H1126M74 720H1126" stroke="#cfc8ba" stroke-width="2"/>
+  <text x="76" y="122" fill="#70404b" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4">FIELD NOTE 03 · NLTK MOVIE REVIEWS</text>
+  <text x="72" y="218" fill="#252521" font-family="Georgia,serif" font-size="66" letter-spacing="-2">The language of a label.</text>
+  <text x="76" y="265" fill="#68675f" font-family="Arial,sans-serif" font-size="22">Words the Naive Bayes model found informative</text>
+  <path d="M600 315V665" stroke="#cfc8ba" stroke-width="2"/>
+  <text x="80" y="345" fill="#466a58" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">FAVORS POSITIVE</text>
+  <text x="650" y="345" fill="#a75b4b" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">FAVORS NEGATIVE</text>
+  <text x="78" y="444" fill="#252521" font-family="Georgia,serif" font-size="56" letter-spacing="-2">magnificent</text>
+  <text x="440" y="438" fill="#466a58" font-family="ui-monospace,monospace" font-size="23">15.0 : 1</text>
+  <path d="M80 464h466" stroke="#466a58" stroke-width="7"/>
+  <text x="80" y="516" fill="#68675f" font-family="Arial,sans-serif" font-size="19">outstanding</text>
+  <text x="440" y="516" fill="#68675f" font-family="ui-monospace,monospace" font-size="17">13.6 : 1</text>
+  <text x="80" y="562" fill="#68675f" font-family="Arial,sans-serif" font-size="19">astounding · fascination</text>
+  <text x="440" y="562" fill="#68675f" font-family="ui-monospace,monospace" font-size="17">10.3 : 1</text>
+  <text x="650" y="444" fill="#252521" font-family="Georgia,serif" font-size="56" letter-spacing="-2">insulting</text>
+  <text x="1015" y="438" fill="#a75b4b" font-family="ui-monospace,monospace" font-size="23">13.0 : 1</text>
+  <path d="M650 464h404" stroke="#a75b4b" stroke-width="7"/>
+  <text x="650" y="516" fill="#68675f" font-family="Arial,sans-serif" font-size="19">vulnerable · ludicrous</text>
+  <text x="1015" y="516" fill="#68675f" font-family="ui-monospace,monospace" font-size="17">12.3 · 11.8</text>
+  <text x="650" y="562" fill="#68675f" font-family="Arial,sans-serif" font-size="19">uninvolving · idiotic</text>
+  <text x="1015" y="562" fill="#68675f" font-family="ui-monospace,monospace" font-size="17">11.7 · 9.8</text>
+  <rect x="80" y="620" width="1040" height="48" fill="#e8dfd7"/>
+  <text x="98" y="650" fill="#70404b" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1">MODEL-SPECIFIC RATIOS</text>
+  <text x="330" y="650" fill="#3c3835" font-family="Arial,sans-serif" font-size="15">Not universal measures of sentiment or word meaning.</text>
+  <text x="78" y="757" fill="#68675f" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">A 72.8% NOTEBOOK HOLDOUT SCORE · ORDERED SPLIT</text>
+</svg>
