@@ -15,7 +15,8 @@ Then open http://localhost:8000/.
 
 SITE CONTENT
 
-- index.html contains the portfolio project carousel and contact links.
+- index.html contains the homepage project carousel and contact links.
+- portfolio.html contains a filterable project gallery.
 - assets/css/portfolio.css contains the site's responsive styles.
 - assets/css/gallery.css gives the homepage a responsive menu overlay and
   an open-book project carousel with two facing pages per desktop spread.

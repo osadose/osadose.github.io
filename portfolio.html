@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#ffffff">
+	<meta name="description" content="Selected data science, machine learning, public health, and language projects by Ose Osadolor.">
+	<link rel="canonical" href="https://osadose.github.io/portfolio.html">
+	<link rel="icon" href="images/avatar.jpg" type="image/jpeg">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+	<link rel="stylesheet" href="assets/css/portfolio.css">
+	<link rel="stylesheet" href="assets/css/gallery.css">
+	<title>Portfolio — Ose Osadolor</title>
+</head>
+<body class="vertical-portfolio portfolio-page">
+	<a class="skip-link" href="#main">Skip to content</a>
+	<header class="site-header">
+		<div class="header-inner">
+			<nav class="header-socials" aria-label="Social profiles">
+				<a href="https://github.com/osadose" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+				<a href="https://www.linkedin.com/in/osadose" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+			</nav>
+			<a class="site-brand" href="index.html#top" aria-label="Osadose home">Osadose</a>
+			<button class="menu-trigger" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open navigation menu">
+				<span></span><span></span><span></span>
+			</button>
+		</div>
+		<div class="site-menu" id="site-menu" role="dialog" aria-modal="true" aria-label="Site navigation" hidden>
+			<button class="menu-close" type="button" aria-label="Close navigation menu"><span></span><span></span></button>
+			<nav aria-label="Main navigation">
+				<a href="index.html#top">Home</a>
+				<a href="portfolio.html" aria-current="page">Portfolio</a>
+				<a href="mailto:osemwosadolor@gmail.com">Contact</a>
+			</nav>
+		</div>
+	</header>
+	<main id="main">
+		<section class="intro section-wrap" id="top" aria-labelledby="page-title">
+			<h1 id="page-title">Portfolio</h1>
+			<p class="intro-copy">Explore selected projects in public health, language, forecasting, computer vision, and predictive modeling. Each project pairs an analytical question with transparent methods and thoughtful limitations.</p>
+		</section>
+
+		<section class="projects section-wrap" id="projects" aria-label="Portfolio projects">
+			<div class="gallery-toolbar">
+				<div class="gallery-controls" role="group" aria-label="Filter projects">
+					<button class="filter-button" type="button" data-gallery-filter="all" aria-pressed="true">All</button>
+					<button class="filter-button" type="button" data-gallery-filter="health" aria-pressed="false">Health</button>
+					<button class="filter-button" type="button" data-gallery-filter="language" aria-pressed="false">Language</button>
+					<button class="filter-button" type="button" data-gallery-filter="forecasting" aria-pressed="false">Forecasting</button>
+					<button class="filter-button" type="button" data-gallery-filter="vision" aria-pressed="false">Vision</button>
+					<button class="filter-button" type="button" data-gallery-filter="classification" aria-pressed="false">Classification</button>
+				</div>
+				<p class="gallery-status sr-only" aria-live="polite">Showing 6 projects</p>
+			</div>
+
+			<div class="project-grid" data-visible-count="6">
+				<article class="project-card" data-category="health">
+					<a class="project-link" href="projects/mental-health.html" aria-label="Read the mental health survey analysis case study">
+						<figure class="project-image project-image-contain">
+							<img src="images/mental-health-target-distribution.png" alt="Notebook chart of processed mental-health labels; counts are not population prevalence">
+						</figure>
+						<span class="project-caption">
+							<span class="project-category">01 / PUBLIC HEALTH · CLASSIFICATION</span>
+							<strong>Mental health indicators</strong>
+							<span class="project-description">A BRFSS 2022 exploration of self-reported mental health days. Missing target labels were imputed, so processed counts are not prevalence estimates.</span>
+							<span class="project-read">Read the case study <span aria-hidden="true">↗</span></span>
+						</span>
+					</a>
+				</article>
+				<article class="project-card" data-category="health">
+					<a class="project-link" href="projects/heart-disease.html" aria-label="Read the heart disease classification case study">
+						<figure class="project-image project-image-contain">
+							<img src="images/download1.png" alt="Saved notebook correlation matrix of Cleveland heart-disease dataset features" loading="lazy">
+						</figure>
+						<span class="project-caption">
+							<span class="project-category">02 / HEALTH DATA · SUPERVISED LEARNING</span>
+							<strong>Heart disease classification</strong>
+							<span class="project-description">A Cleveland dataset becomes a study in classification, correlation, and why a promising holdout score needs context.</span>
+							<span class="project-read">Read the case study <span aria-hidden="true">↗</span></span>
+						</span>
+					</a>
+				</article>
+				<article class="project-card" data-category="language">
+					<a class="project-link" href="projects/movie-sentiment.html" aria-label="Read the movie review sentiment case study">
+						<figure class="project-image project-image-contain">
+							<img src="images/movie-sentiment-features.svg" alt="Notebook-derived ratios for informative positive and negative movie review words" loading="lazy">
+						</figure>
+						<span class="project-caption">
+							<span class="project-category">03 / LANGUAGE · SENTIMENT</span>
+							<strong>Movie review sentiment</strong>
+							<span class="project-description">A word-presence model examines 2,000 reviews. Its reported score is exploratory, from a fixed split, not a broad performance guarantee.</span>
+							<span class="project-read">Read the case study <span aria-hidden="true">↗</span></span>
+						</span>
+					</a>
+				</article>
+				<article class="project-card" data-category="forecasting">
+					<a class="project-link" href="https://github.com/osadose/osadose/blob/main/Predictive_Analysis_of_COVID_19_Case_Trends.ipynb" target="_blank" rel="noopener noreferrer" aria-label="Open the COVID-19 case trends notebook on GitHub">
+						<figure class="project-image project-image-contain">
+							<img src="images/covid-us-case-trend.png" alt="Saved chart of cumulative confirmed COVID-19 cases in the United States from 2020 to 2023" loading="lazy">
+						</figure>
+						<span class="project-caption">
+							<span class="project-category">04 / FORECASTING</span>
+							<strong>COVID-19 case trends</strong>
+							<span class="project-description">An exploratory notebook on historical case trends and predictive analysis.</span>
+							<span class="project-read">Open the notebook <span aria-hidden="true">↗</span></span>
+						</span>
+					</a>
+				</article>
+				<article class="project-card" data-category="vision">
+					<a class="project-link" href="https://github.com/osadose/osadose/blob/main/CIFAR_10_Image_Classifier_using_Convolutional_Neural_Network_ipynbed3.ipynb" target="_blank" rel="noopener noreferrer" aria-label="Open the CIFAR-10 image classifier notebook on GitHub">
+						<figure class="project-image project-image-contain project-image-cifar">
+							<img src="images/cifar10-airplane.png" alt="CIFAR-10 airplane sample, not a model prediction" loading="lazy">
+						</figure>
+						<span class="project-caption">
+							<span class="project-category">05 / COMPUTER VISION</span>
+							<strong>CIFAR-10 image classifier</strong>
+							<span class="project-description">A convolutional neural network experiment using the CIFAR-10 image dataset. Images shown are dataset samples, not model predictions.</span>
+							<span class="project-read">Open the notebook <span aria-hidden="true">↗</span></span>
+						</span>
+					</a>
+				</article>
+				<article class="project-card" data-category="classification">
+					<a class="project-link" href="https://github.com/osadose/osadose/blob/main/Predictive_Modeling_of_Iris_Species_Using_Logistic_Regression_ipynbed3.ipynb" target="_blank" rel="noopener noreferrer" aria-label="Open the Iris species prediction notebook on GitHub">
+						<figure class="project-image project-image-contain">
+							<img src="images/scatterplot_matrix.png" alt="Saved notebook scatterplot matrix of Iris measurements by species" loading="lazy">
+						</figure>
+						<span class="project-caption">
+							<span class="project-category">06 / CLASSIFICATION</span>
+							<strong>Iris species prediction</strong>
+							<span class="project-description">A logistic regression notebook explores classification across the three Iris species.</span>
+							<span class="project-read">Open the notebook <span aria-hidden="true">↗</span></span>
+						</span>
+					</a>
+				</article>
+			</div>
+			<p class="project-note"><strong>Research note:</strong> Featured case studies report notebook outputs with methodology caveats; reported metrics have not been independently reproduced.</p>
+		</section>
+	</main>
+	<footer class="site-footer">
+		<p>Copyright © <time datetime="2026">2026</time>. <strong>Osadose.</strong> All rights reserved.</p>
+		<div><a href="index.html">Home</a><a href="https://github.com/osadose" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+	</footer>
+	<script src="assets/js/portfolio.js" defer></script>
+</body>
+</html>
